@@ -1,0 +1,8 @@
+order_id,order_date,region,product,quantity,unit_price_cents
+1,2026-01-05,Midwest,Widget,4,1200
+2,2026-01-10,West,Gadget,2,2500
+3,2026-01-20,Midwest,Gadget,3,2500
+4,2026-02-01,Midwest,Widget,6,1200
+5,2026-02-03,West,Widget,8,1200
+6,2026-02-18,West,Gadget,4,2500
+7,2026-02-20,Midwest,Gadget,-2,2500

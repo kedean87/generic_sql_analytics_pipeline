@@ -1,0 +1,15 @@
+{
+  "database": "../warehouse.sqlite",
+  "table": "sensor_readings",
+  "source": {"format": "jsonl", "path": "../data/sensors.jsonl"},
+  "primary_key": ["sensor_id", "observed_at"],
+  "load_mode": "upsert",
+  "max_reject_ratio": 0.25,
+  "columns": [
+    {"name": "sensor_id", "type": "text"},
+    {"name": "observed_at", "type": "datetime"},
+    {"name": "temperature_c", "type": "real", "nullable": false},
+    {"name": "online", "type": "boolean", "nullable": false}
+  ],
+  "views": {"sensor_summary": "../sql/sensor_summary.sql", "sensor_rolling": "../sql/sensor_rolling.sql"}
+}

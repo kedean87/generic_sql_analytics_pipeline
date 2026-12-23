@@ -1,0 +1,5 @@
+{"sensor_id":"A","observed_at":"2026-01-01T00:00:00Z","temperature_c":22.4,"online":true}
+{"sensor_id":"A","observed_at":"2026-01-01T01:00:00Z","temperature_c":24.1,"online":true}
+{"sensor_id":"A","observed_at":"2026-01-01T02:00:00Z","temperature_c":31.8,"online":true}
+{"sensor_id":"B","observed_at":"2026-01-01T00:00:00Z","temperature_c":18.2,"online":true}
+{"sensor_id":"B","observed_at":"2026-01-01T01:00:00Z","temperature_c":19.3,"online":false}
